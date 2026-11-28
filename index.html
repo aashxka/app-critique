@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>App Critique</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#1c1c1c;color:white;font:400 clamp(15px,1.55vw,30px)/1.5 Arial,sans-serif}main{height:100svh;position:relative;overflow:hidden}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}button:focus-visible{outline:2px solid white;outline-offset:5px}h1,h2{font:normal 5vw/1.05 Georgia,serif;margin:0}h1{position:absolute;left:57.5%;top:50%;transform:translateY(-50%);letter-spacing:-.045em}button.logo{position:absolute;border-radius:50%;padding:0;transition:left .85s cubic-bezier(.4,0,.15,1),top .85s cubic-bezier(.4,0,.15,1),width .85s,opacity .3s;aspect-ratio:1;overflow:hidden}svg{display:block;width:100%;height:100%}.pin{background:#e60023;left:20.3%;top:34.3%;width:18.4vw}.maps{left:38.7%;top:22.6%;width:16.9vw}.luma{left:38.5%;top:51.5%;width:16.9vw;background:linear-gradient(125deg,#ca1763,#de8192 36%,#ecb44b 65%,#cc532e);display:grid;place-items:center}.logo span{font:bold .37em Arial;letter-spacing:-.08em}.logo{container-type:inline-size}.luma span{font-size:34cqw}.logo small{font-size:.48em;vertical-align:top}
+.cover .logo{animation:enter .7s backwards}.cover .maps{animation-delay:.18s}.cover .luma{animation-delay:.36s}@keyframes enter{from{opacity:0;transform:translate(-8%,10%) rotate(-14deg) scale(.86)}}
+.menu .logo{width:6.45vw;top:37.8%}.menu .pin{left:7.8%}.menu .maps{left:38.5%}.menu .luma{left:69.2%}.choices{position:absolute;left:7.8%;right:0;top:calc(37.8% + 8.4vw);display:grid;grid-template-columns:repeat(3,1fr)}.choice{display:grid;justify-items:start;gap:.4em}.choice button{padding:0;text-align:left;animation:down .55s .58s backwards}.choice button+button{animation-delay:.69s}.choice i{color:#aaa;font-style:normal;margin-right:.6em}.choice button:hover{text-decoration:underline;text-underline-offset:.2em}@keyframes down{from{opacity:0;transform:translateY(-14px)}}
+.detail .logo{top:3.4%;left:2%;width:min(5.6vw,10vh)}.detail .logo:not(.selected){opacity:0;visibility:hidden}.copy{position:absolute;bottom:5%;left:2%;max-width:45%;font-size:1.8vw}.copy h2{font-size:2.8vw}.copy dt{color:#aaa;margin-top:1.1em}.copy dd,.copy dl{margin:0}.phone{position:absolute;right:1.4%;top:50%;transform:translateY(-50%);width:min(31vw,46.5svh);aspect-ratio: .493;border:3px ridge #c3c2bf;border-radius:15% / 7.5%;background:#080808;padding:1%;display:grid}.screen{background:#1c1c1c;border-radius:12% / 6%;overflow:hidden;position:relative;display:grid;place-items:center;text-align:center}.screen:before{content:'';position:absolute;z-index:1;top:0;width:42%;height:4%;border-radius:0 0 14px 14px;background:#080808}.screen video{width:100%;height:100%;position:absolute;object-fit:contain}.controls{position:relative;padding:12px;font-size:clamp(12px,1vw,18px)}.controls button,nav button{border:1px solid #666;border-radius:99px;padding:.5em .85em;background:#222}.controls p{max-width:21em;color:#bbb}.live .controls{align-self:end;opacity:0}.live:hover .controls,.live:focus-within .controls{opacity:1}nav{position:absolute;bottom:1%;left:50%;transform:translateX(-50%);font-size:15px}nav button{min-width:40px}[hidden]{display:none!important}
+@media(max-aspect-ratio:4/5){h1{left:15%;top:68%;font-size:11vw}.pin{left:15%;width:33vw}.maps,.luma{left:49%;width:30vw}.maps{top:23%}.luma{top:41%}.choices{display:contents}.choice{position:absolute;left:26%;font-size:4vw}.choice:nth-child(1),.menu .pin{top:20%}.choice:nth-child(2),.menu .maps{top:46%}.choice:nth-child(3),.menu .luma{top:72%}.menu .logo{left:6%;width:15vw}.detail .logo{width:12vw;left:5%}.phone{right:5%;top:31%;width:min(46vw,25vh)}.copy{left:5%;bottom:8%;max-width:90%;font-size:4vw}.copy h2{font-size:7vw}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
+</style></head><body><main class="cover">
+<h1>App Critique</h1>
+<button class="logo pin" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="white" transform="translate(3 3) scale(.75)" d="M12.2 0C5.6 0 2.2 4.7 2.2 8.6c0 2.4.9 4.6 2.8 5.4.3.1.6 0 .7-.4l.4-1.6c.1-.3.1-.5-.2-.8-.5-.6-.9-1.4-.9-2.5 0-3.3 2.5-6.2 6.5-6.2 3.6 0 5.6 2.2 5.6 5.1 0 3.8-1.7 7-4.3 7-1.4 0-2.5-1.2-2.1-2.6.4-1.7 1.2-3.5 1.2-4.8 0-1.1-.6-2-1.8-2-1.5 0-2.8 1.6-2.8 3.8 0 1.4.5 2.3.5 2.3l-1.9 8c-.3 1.4-.2 3.1-.1 4.4 1-.9 2.3-2.8 2.7-4.2l1-3.9c.5.9 1.9 1.7 3.4 1.7 4.5 0 7.6-4.1 7.6-9.5C20.5 3.7 17.1 0 12.2 0Z"/></svg></button>
+<button class="logo maps" aria-label="Google Maps"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" fill="#85838b"/><path fill="#419856" d="M0 0h100L0 78z"/><path fill="#3699da" d="M0 78l36-27 35 49H0z"/><path stroke="white" stroke-width="7" d="m37 51 35 50"/><path stroke="#ffcc00" stroke-width="9" d="M-5 78 90 8"/><text x="16" y="36" fill="white" font-family="Arial" font-size="29">G</text><path fill="#ba3006" d="M76 49S56 29 56 19a20 20 0 1 1 40 0c0 10-20 30-20 30"/><circle cx="76" cy="17" r="8" fill="#832303"/></svg></button>
+<button class="logo luma" aria-label="Luma"><span>luma<small>✦</small></span></button>
+<div class="choices" hidden></div><section id="detail" hidden><div class="copy"><h2></h2><dl><dt>User</dt><dd id="user"></dd><dt>Task</dt><dd id="task"></dd></dl></div><div class="phone"><div class="screen"><video autoplay muted playsinline hidden></video><div class="controls"><button id="connect">Connect phone</button><p id="status" role="status"></p></div></div></div></section>
+<nav aria-label="Slides"><button id="back" aria-label="Previous slide" hidden>←</button> <button id="next" aria-label="Next slide">→</button></nav></main>
+<script>
+const apps=[['Personalized discovery','AI-powered visual search'],['Ask Maps with Gemini','Local Vibe and exploration'],['Event discovery','Registration and attendance']];
+const $=s=>document.querySelector(s), deck=$('main'), logos=[...document.querySelectorAll('.logo')], video=$('video');
+let page='cover',stream=null,request=0;
+function stopShare(){
+  request++;
+  if(stream)stream.getTracks().forEach(track=>track.stop());
+  stream=null;video.srcObject=null;video.hidden=true;
+  $('.screen').classList.remove('live');$('#connect').disabled=false;$('#connect').textContent='Connect phone';
+  $('#status').textContent='Choose a window showing your mirrored iPhone.';
+}
+function show(place,app=0,flow=0){
+  stopShare();page=place;deck.className=place;
+  $('h1').hidden=place!=='cover';$('.choices').hidden=place!=='menu';$('#detail').hidden=place!=='detail';
+  $('#back').hidden=place==='cover';$('#next').hidden=place!=='cover';
+  logos.forEach((logo,i)=>{logo.classList.toggle('selected',i===app);logo.tabIndex=place==='detail'?-1:0});
+  if(place==='detail'){
+    const maps=app===1&&flow===0;
+    $('h2').textContent=maps?'Ask Maps':apps[app][flow];
+    $('#user').textContent=maps?'A commuter is planning a day in Toronto.':'—';
+    $('#task').textContent=maps?'Travel from Whitby GO to Union Station and find a suitable lunch spot.':'—';
+    $('#connect').focus({preventScroll:true});
+  }else if(place==='menu')logos[app].focus({preventScroll:true});
+}
+apps.forEach((flows,i)=>{
+  const group=document.createElement('div');group.className='choice';
+  flows.forEach((label,j)=>{const button=document.createElement('button');button.innerHTML='<i>0'+(j+1)+'</i>'+label;button.onclick=()=>show('detail',i,j);group.append(button)});
+  $('.choices').append(group);
+  logos[i].onclick=()=>{if(page==='menu')show('detail',i);else if(page==='cover')show('menu')};
+});
+$('#next').onclick=()=>show('menu');
+$('#back').onclick=()=>show(page==='detail'?'menu':'cover',Math.max(0,logos.findIndex(l=>l.classList.contains('selected'))));
+document.addEventListener('keydown',e=>{
+ if(e.repeat)return;
+ if(e.key==='ArrowRight'&&page==='cover')$('#next').click();
+ if((e.key==='ArrowLeft'||e.key==='Escape')&&page!=='cover')$('#back').click();
+});
+$('#connect').onclick=async()=>{
+ if(stream){stopShare();return}
+ if(!navigator.mediaDevices?.getDisplayMedia){$('#status').textContent='Open the HTTPS deck in a desktop browser that supports window sharing.';return}
+ const ticket=++request;$('#connect').disabled=true;
+ try{
+   const chosen=await navigator.mediaDevices.getDisplayMedia({video:{displaySurface:'window'},audio:false});
+   if(ticket!==request){chosen.getTracks().forEach(t=>t.stop());return}
+   stream=chosen;video.srcObject=chosen;video.hidden=false;await video.play();
+   if(ticket!==request)return;
+   $('.screen').classList.add('live');$('#connect').textContent='Disconnect';$('#status').textContent='';
+   chosen.getVideoTracks()[0].onended=()=>{if(stream===chosen)stopShare()};
+ }catch(error){if(ticket===request){stopShare();$('#status').textContent=error.name==='NotAllowedError'?'Sharing canceled or blocked. Connect again when ready.':'Window unavailable. Open the mirrored phone window and try again.'}}
+ finally{if(ticket===request)$('#connect').disabled=false}
+};
+window.addEventListener('pagehide',stopShare);
+</script></body></html>
